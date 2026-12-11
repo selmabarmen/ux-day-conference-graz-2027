@@ -1,0 +1,343 @@
+{
+  "fields": [
+    {
+      "type": "text",
+      "default": null,
+      "icon": "text-input",
+      "key": "heading",
+      "label": "Heading",
+      "localised": false,
+      "options": {
+        "wrapping": true,
+        "multiline": false
+      },
+      "tab": "ungrouped",
+      "validation": {
+        "enforceMinMax": true,
+        "max": null,
+        "min": null,
+        "regex": null,
+        "regexError": null,
+        "required": false,
+        "unit": "length"
+      },
+      "value": null,
+      "version": 1,
+      "visibility": {
+        "hidden": false,
+        "showByValue": {
+          "field": null
+        }
+      }
+    },
+    {
+      "type": "rows",
+      "default": null,
+      "icon": "rows",
+      "key": "schedule",
+      "label": "Schedule",
+      "options": {
+        "compact": true,
+        "allowEditing": true,
+        "itemLabel": "Row"
+      },
+      "tab": "ungrouped",
+      "validation": {
+        "max": null,
+        "min": null,
+        "unit": "rows"
+      },
+      "value": [
+        {
+          "type": "group",
+          "displayField": null,
+          "icon": "group",
+          "key": "schedule-element",
+          "label": "Schedule-element",
+          "tab": "ungrouped",
+          "value": [
+            {
+              "type": "date",
+              "default": null,
+              "icon": "calendar",
+              "key": "time",
+              "label": "Time",
+              "options": {
+                "outputFormat": "iso",
+                "removable": false,
+                "showTime": true,
+                "defaultToNow": true,
+                "useAsUpdatedAt": false,
+                "only": null
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "max": null,
+                "min": null,
+                "required": false,
+                "unit": "date",
+                "isString": true
+              },
+              "value": null,
+              "version": 2,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "session",
+              "label": "Session",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "details",
+              "label": "Details",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            }
+          ],
+          "version": 1,
+          "visibility": {
+            "hidden": false,
+            "showByValue": {
+              "field": null
+            }
+          }
+        },
+        {
+          "type": "group",
+          "displayField": null,
+          "icon": "group",
+          "key": "schedule-element-1",
+          "label": "Schedule-element-1",
+          "tab": "ungrouped",
+          "value": [
+            {
+              "type": "date",
+              "default": null,
+              "icon": "calendar",
+              "key": "time",
+              "label": "Time",
+              "options": {
+                "outputFormat": "iso",
+                "removable": false,
+                "showTime": true,
+                "defaultToNow": true,
+                "useAsUpdatedAt": false,
+                "only": null
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "max": null,
+                "min": null,
+                "required": false,
+                "unit": "date",
+                "isString": true
+              },
+              "value": null,
+              "version": 2,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "session",
+              "label": "Session",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "speakerName",
+              "label": "SpeakerName",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "speakerHref",
+              "label": "SpeakerHref",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "default": null,
+              "icon": "text-input",
+              "key": "details",
+              "label": "Details",
+              "localised": false,
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "tab": "ungrouped",
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            }
+          ],
+          "version": 1,
+          "visibility": {
+            "hidden": false,
+            "showByValue": {
+              "field": null
+            }
+          }
+        }
+      ],
+      "version": 1,
+      "visibility": {
+        "hidden": false,
+        "showByValue": {
+          "field": null
+        }
+      }
+    }
+  ],
+  "tabs": [
+    {
+      "label": "ungrouped",
+      "groupAs": null
+    }
+  ]
+}

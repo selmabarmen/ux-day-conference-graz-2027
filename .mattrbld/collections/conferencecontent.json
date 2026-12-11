@@ -1,0 +1,22 @@
+{
+  "allowedTypes": null,
+  "defaultFilename": null,
+  "dir": "/data",
+  "disableComments": false,
+  "disablePreview": false,
+  "draftByDefault": false,
+  "linkable": false,
+  "maxSize": null,
+  "permissions": {
+    "everybody": [
+      "everything"
+    ]
+  },
+  "rawEntityNames": true,
+  "schemas": [
+    "/.mattrbld/schemas/speakers.json",
+    "/.mattrbld/schemas/program.json"
+  ],
+  "type": "json",
+  "urlTemplate": ""
+}
