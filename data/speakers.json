@@ -83,20 +83,6 @@
       "image": "images/daniel-smith.avif",
       "company": "Innovation Agency",
       "roles": "Speaker"
-    },
-    {
-      "additionalBio": "Tester",
-      "bio": "Tester",
-      "example": null,
-      "name": "Tester",
-      "slug": "Tester",
-      "talk": "Tester",
-      "social": "Tester",
-      "role": null,
-      "website": null,
-      "image": null,
-      "company": null,
-      "roles": null
     }
   ],
   "___mb_schema": "/.mattrbld/schemas/speakers.json"
