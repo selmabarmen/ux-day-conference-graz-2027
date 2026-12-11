@@ -1,0 +1,17 @@
+{{ range hugo.Data.speakers.speakers }}
+  {{ $.AddPage (dict
+    "path" .slug
+    "title" .name
+    "params" (dict
+      "role" .role
+      "company" .company
+      "roles" .roles
+      "bio" .bio
+      "additionalBio" .additionalBio
+      "talk" .talk
+      "image" .image
+      "website" .website
+      "social" .social
+    )
+  ) }}
+{{ end }}

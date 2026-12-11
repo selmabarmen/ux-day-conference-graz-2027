@@ -1,0 +1,6 @@
+locale = 'en-gb'
+title = 'UX Day Graz 2027'
+relativeURLs = true
+disableKinds = ['taxonomy', 'term', 'RSS']
+build.cleanDestinationDir.enable = true
+removePathAccents = true

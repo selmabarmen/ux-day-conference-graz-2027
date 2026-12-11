@@ -1,0 +1,30 @@
+
+{{ define "main" }}
+
+<h1 class="page-title">Speakers</h1>
+
+<main>
+  <h2>Meet our featured speakers</h2>
+  <p>
+    Learn from designers, researchers, and developers sharing practical insights in UX design.
+  </p>
+
+  <div class="speaker-grid">
+
+    {{ range .RegularPages }}
+
+      <a class="speaker-card" href="{{ .RelPermalink }}">
+        <img src="{{ .Params.image | relURL }}"
+             alt="Portrait of {{ .Title }}">
+
+        <h3>{{ .Title }}</h3>
+        <p>{{ .Params.role }}</p>
+        <p>View profile →</p>
+      </a>
+
+    {{ end }}
+
+  </div>
+</main>
+
+{{ end }}
