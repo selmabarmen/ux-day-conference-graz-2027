@@ -1,0 +1,11 @@
+{
+  "content": "data",
+  "media": "static/images",
+  "public": "static",
+  "configs": [
+    "hugo.toml",
+    "data"
+  ],
+  "customCommit": false,
+  "arrangement": []
+}
