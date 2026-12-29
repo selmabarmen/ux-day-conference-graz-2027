@@ -1,6 +1,20 @@
 {
   "speakers": [
     {
+      "additionalBio": "The session discusses readable text, keyboard navigation and clear labels.",
+      "bio": "Jane is an example speaker created for this student website. Her example session introduces accessibility principles for digital interfaces.",
+      "example": true,
+      "name": "Jane Smith UPDATE",
+      "slug": "jane-smith",
+      "talk": "Accessibility in everyday design",
+      "social": "@jane-smith",
+      "role": "Accessibility Designer",
+      "website": "#",
+      "image": "images/jane-smith.avif",
+      "company": "Inclusive Web Lab, Vienna",
+      "roles": "Speaker"
+    },
+    {
       "additionalBio": "He is passionate about technology, design, and improving digital experiences. In his free time, he enjoys photography, travelling, and learning new skills.",
       "bio": "Alex Berger is a UX designer and web developer from Graz, Austria. He enjoys creating simple and user-friendly websites. Alex also enjoy playing chess. UPDATE",
       "example": false,
@@ -15,17 +29,17 @@
       "roles": "Speaker, Volunteer"
     },
     {
-      "additionalBio": "The session discusses readable text, keyboard navigation and clear labels.",
-      "bio": "Jane is an example speaker created for this student website. Her example session introduces accessibility principles for digital interfaces.",
+      "additionalBio": "The session covers coding and moderns websites. ",
+      "bio": "James is a web developer who enjoys building websites.",
       "example": true,
-      "name": "Jane Smith",
-      "slug": "jane-smith",
-      "talk": "Accessibility in everyday design",
-      "social": "@jane-smith",
-      "role": "Accessibility Designer",
+      "name": "James Wood",
+      "slug": "james-wood",
+      "talk": "Building modern websites",
+      "social": "@james-wood",
+      "role": "Web Developer",
       "website": "#",
-      "image": "images/jane-smith.avif",
-      "company": "Inclusive Web Lab, Vienna",
+      "image": "images/james-wood.avif",
+      "company": "Tech Solutions",
       "roles": "Speaker"
     },
     {
@@ -40,20 +54,6 @@
       "website": "#",
       "image": "images/john-miller.avif",
       "company": "Human Insights Group, Graz",
-      "roles": "Speaker"
-    },
-    {
-      "additionalBio": "The session covers coding and moderns websites. ",
-      "bio": "James is a web developer who enjoys building websites.",
-      "example": true,
-      "name": "James Wood",
-      "slug": "james-wood",
-      "talk": "Building modern websites",
-      "social": "@james-wood",
-      "role": "Web Developer",
-      "website": "#",
-      "image": "images/james-wood.avif",
-      "company": "Tech Solutions",
       "roles": "Speaker"
     },
     {
