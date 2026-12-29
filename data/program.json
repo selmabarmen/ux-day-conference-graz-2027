@@ -4,7 +4,9 @@
     {
       "time": "08:00–09:00",
       "session": "Arrival and check-in",
-      "details": "Meet other participants before the talks begin."
+      "details": "Meet other participants before the talks begin.",
+      "speakerHref": "alex-berger",
+      "speakerName": "Alex Berger"
     },
     {
       "time": "09:00–09:30",
