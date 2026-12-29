@@ -1,16 +1,18 @@
-
 {
   "heading": "Program",
   "schedule": [
     {
       "time": "08:00–09:00",
       "session": "Arrival and check-in",
-      "details": "Meet other participants before the talks begin."
+      "details": "Meet other participants before the talks begin.",
+      "speakerHref": "speakers/alex-berger/",
+      "speakerName": "Alex Berger"
     },
     {
       "time": "09:00–09:30",
       "session": "Welcome to UX Day Graz",
-      "details": "Introduction to the event and its theme."
+      "details": "Introduction to the event and its theme.",
+      "speakerName": "Alex Berger"
     },
     {
       "time": "09:30–10:15",
