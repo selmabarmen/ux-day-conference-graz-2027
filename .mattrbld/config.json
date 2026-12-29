@@ -60,7 +60,7 @@
   "media": {
     "advanced": false,
     "customFields": null,
-    "dir": null,
+    "dir": "/static/images",
     "maxSize": null,
     "outputPath": null,
     "permissions": {
