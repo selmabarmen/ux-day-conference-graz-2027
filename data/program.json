@@ -1,4 +1,3 @@
-
 {
   "heading": "Program",
   "schedule": [
@@ -10,7 +9,8 @@
     {
       "time": "09:00–09:30",
       "session": "Welcome to UX Day Graz",
-      "details": "Introduction to the event and its theme."
+      "details": "Introduction to the event and its theme.",
+      "speakerName": "Alex Berger"
     },
     {
       "time": "09:30–10:15",
