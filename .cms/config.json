@@ -3,7 +3,8 @@
   "media": "static/images",
   "public": "static",
   "configs": [
-    "hugo.toml"
+    "hugo.toml",
+    "data/program.json"
   ],
   "customCommit": false,
   "arrangement": []
