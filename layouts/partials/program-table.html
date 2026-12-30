@@ -9,9 +9,11 @@
   </thead>
 
   <tbody>
-    {{ range . }}
+{{ $current := time.Parse "15:04" .startTime }}
+{{ range .schedule }}
+      {{ $end := $current.Add (time.ParseDuration (printf "%dm" .duration)) }}
       <tr>
-        <td>{{ .time }}</td>
+        <td>{{ $current.Format "15:04" }}–{{ $end.Format "15:04" }}</td>
         <td>{{ .session }}</td>
         
         <td>
@@ -25,6 +27,7 @@
 </td>
 
       </tr>
+      {{ $current = $end }}
     {{ end }}
   </tbody>
 </table>

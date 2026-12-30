@@ -6,7 +6,7 @@
 <main>
   <h2>Conference program</h2>
 
-  {{ partial "program-table.html" .Params.sessions }}
+  {{ partial "program-table.html" (dict "startTime" .Params.startTime "schedule" .Params.sessions) }}
 </main>
 
 {{ end }}
