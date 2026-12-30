@@ -24,12 +24,12 @@
     },
     {
       "session": "Break",
-      "duration": 29,
+      "duration": "30",
       "details": "Refreshments and networking."
     },
     {
       "session": "Design with AI",
-      "duration": 43,
+      "duration": "40",
       "details": "Design talk on how AI can imporve design. ",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller"
