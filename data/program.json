@@ -1,10 +1,10 @@
 {
   "heading": "Program",
-  "startTime": "07:00",
+  "startTime": "08:00",
   "schedule": [
     {
       "session": "Arrival and check-in",
-      "duration": 60,
+      "duration": "60",
       "details": "Meet other participants before the talks begin.",
       "speakerHref": "speakers/alex-berger/",
       "speakerName": "Alex Berger"
