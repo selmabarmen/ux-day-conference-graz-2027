@@ -1,4 +1,3 @@
-
 <table class="schedule">
   <thead>
     <tr>
@@ -9,13 +8,15 @@
   </thead>
 
   <tbody>
-{{ $current := time.Parse "15:04" .startTime }}
-{{ range .schedule }}
-      {{ $end := $current.Add (time.ParseDuration (printf "%dm" .duration)) }}
+    {{ $current := time.AsTime (printf "2027-01-01T%s:00" .startTime) }}
+
+    {{ range .schedule }}
+      {{ $end := $current.Add (time.Duration "minute" (int .duration)) }}
+
       <tr>
         <td>{{ $current.Format "15:04" }}–{{ $end.Format "15:04" }}</td>
         <td>{{ .session }}</td>
-        
+
         <td>
           {{ if .speakerName }}
             <a href="{{ .speakerHref | relURL }}" class="speaker-link">
@@ -24,9 +25,9 @@
             ·
           {{ end }}
           {{ .details }}
-</td>
-
+        </td>
       </tr>
+
       {{ $current = $end }}
     {{ end }}
   </tbody>
