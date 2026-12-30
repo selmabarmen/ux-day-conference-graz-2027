@@ -1,28 +1,256 @@
 {
   "fields": [
-    { "type": "text", "key": "heading", "label": "Heading", "options": { "wrapping": true, "multiline": false } },
-    { "type": "text", "key": "startTime", "label": "Start time (HH:MM)", "options": { "wrapping": false, "multiline": false }, "validation": { "required": true, "regex": "^(?:[01]\\d|2[0-3]):[0-5]\\d$", "regexError": "Use the format HH:MM, for example 09:00." } },
+    {
+      "type": "text",
+      "key": "heading",
+      "label": "Heading",
+      "options": {
+        "wrapping": true,
+        "multiline": false
+      },
+      "default": null,
+      "icon": "text-input",
+      "localised": false,
+      "tab": null,
+      "validation": {
+        "enforceMinMax": true,
+        "max": null,
+        "min": null,
+        "regex": null,
+        "regexError": null,
+        "required": false,
+        "unit": "length"
+      },
+      "value": null,
+      "version": 1,
+      "visibility": {
+        "hidden": false,
+        "showByValue": {
+          "field": null
+        }
+      }
+    },
+    {
+      "type": "text",
+      "key": "startTime",
+      "label": "Start time (HH:MM)",
+      "options": {
+        "wrapping": false,
+        "multiline": false
+      },
+      "validation": {
+        "enforceMinMax": true,
+        "max": null,
+        "min": null,
+        "regex": "^(?:[01]\\d|2[0-3]):[0-5]\\d$",
+        "regexError": "Use the format HH:MM, for example 09:00.",
+        "required": true,
+        "unit": "length"
+      },
+      "default": null,
+      "icon": "text-input",
+      "localised": false,
+      "tab": null,
+      "value": null,
+      "version": 1,
+      "visibility": {
+        "hidden": false,
+        "showByValue": {
+          "field": null
+        }
+      }
+    },
     {
       "type": "rows",
       "key": "schedule",
       "label": "Schedule",
-      "options": { "compact": true, "allowEditing": true, "itemLabel": "Session" },
-      "validation": { "unit": "rows" },
+      "options": {
+        "compact": true,
+        "allowEditing": true,
+        "itemLabel": "Session"
+      },
+      "validation": {
+        "max": null,
+        "min": null,
+        "unit": "rows"
+      },
       "value": [
         {
           "type": "group",
           "key": "schedule-element",
           "label": "Session",
           "value": [
-            { "type": "text", "key": "session", "label": "Session", "options": { "wrapping": true, "multiline": false } },
-            { "type": "number", "key": "duration", "label": "Duration (minutes)", "validation": { "required": true, "min": 1, "max": 1440, "unit": "number" } },
-            { "type": "text", "key": "details", "label": "Details", "options": { "wrapping": true, "multiline": false } },
-            { "type": "text", "key": "speakerName", "label": "Speaker name", "options": { "wrapping": true, "multiline": false } },
-            { "type": "text", "key": "speakerHref", "label": "Speaker link", "options": { "wrapping": true, "multiline": false } }
-          ]
+            {
+              "type": "text",
+              "key": "session",
+              "label": "Session",
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "default": null,
+              "icon": "text-input",
+              "localised": false,
+              "tab": null,
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "number",
+              "key": "duration",
+              "label": "Duration (minutes)",
+              "validation": {
+                "max": 1440,
+                "min": 1,
+                "required": true
+              },
+              "default": null,
+              "icon": "number",
+              "localised": false,
+              "tab": null,
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "key": "details",
+              "label": "Details",
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "default": null,
+              "icon": "text-input",
+              "localised": false,
+              "tab": null,
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "key": "speakerName",
+              "label": "Speaker name",
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "default": null,
+              "icon": "text-input",
+              "localised": false,
+              "tab": null,
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            },
+            {
+              "type": "text",
+              "key": "speakerHref",
+              "label": "Speaker link",
+              "options": {
+                "wrapping": true,
+                "multiline": false
+              },
+              "default": null,
+              "icon": "text-input",
+              "localised": false,
+              "tab": null,
+              "validation": {
+                "enforceMinMax": true,
+                "max": null,
+                "min": null,
+                "regex": null,
+                "regexError": null,
+                "required": false,
+                "unit": "length"
+              },
+              "value": null,
+              "version": 1,
+              "visibility": {
+                "hidden": false,
+                "showByValue": {
+                  "field": null
+                }
+              }
+            }
+          ],
+          "displayField": null,
+          "icon": "group",
+          "tab": null,
+          "version": 1,
+          "visibility": {
+            "hidden": false,
+            "showByValue": {
+              "field": null
+            }
+          }
         }
-      ]
+      ],
+      "default": null,
+      "icon": "rows",
+      "tab": null,
+      "version": 1,
+      "visibility": {
+        "hidden": false,
+        "showByValue": {
+          "field": null
+        }
+      }
     }
   ],
-  "tabs": [{ "label": "ungrouped", "groupAs": null }]
+  "tabs": [
+    {
+      "label": "ungrouped",
+      "groupAs": null
+    }
+  ]
 }

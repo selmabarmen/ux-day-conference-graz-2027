@@ -2,18 +2,75 @@
   "heading": "Program",
   "startTime": "08:00",
   "schedule": [
-    { "session": "Arrival and check-in", "duration": 60, "details": "Meet other participants before the talks begin.", "speakerHref": "speakers/alex-berger/", "speakerName": "Alex Berger" },
-    { "session": "Welcome to UX Day Graz", "duration": 30, "details": "Introduction to the event and its theme.", "speakerName": "Alex Berger" },
-    { "session": "Designing simple interfaces", "duration": 45, "speakerName": "Alex Berger", "speakerHref": "speakers/alex-berger/", "details": "Example talk" },
-    { "session": "Break", "duration": 30, "details": "Refreshments and networking." },
-    { "session": "Accessibility in everyday design", "duration": 45, "speakerName": "Jane Smith", "speakerHref": "speakers/jane-smith/", "details": "Example speaker and talk" },
-    { "session": "Understanding user needs", "duration": 45, "speakerName": "John Miller", "speakerHref": "speakers/john-miller/", "details": "Example speaker and talk" },
-    { "session": "Lunch break", "duration": 60, "details": "Time to relax and meet other attendees." },
-    { "session": "Group discussion", "duration": 60, "details": "Ideas for improving real-world digital experiences." },
-    { "session": "Content and navigation", "duration": 45, "details": "How to organise information so people can find it." },
-    { "session": "Break", "duration": 30, "details": "Informal networking." },
-    { "session": "Questions and discussion", "duration": 60, "details": "Share experiences and lessons learned." },
-    { "session": "Closing", "duration": 30, "details": "Summary and next steps." }
+    {
+      "session": "Arrival and check-in",
+      "duration": 60,
+      "details": "Meet other participants before the talks begin.",
+      "speakerHref": "speakers/alex-berger/",
+      "speakerName": "Alex Berger"
+    },
+    {
+      "session": "Welcome to UX Day Graz",
+      "duration": 30,
+      "details": "Introduction to the event and its theme.",
+      "speakerName": "Alex Berger"
+    },
+    {
+      "session": "Break",
+      "duration": 30,
+      "details": "Refreshments and networking."
+    },
+    {
+      "session": "3 Understanding user needs",
+      "duration": 45,
+      "speakerName": "John Miller",
+      "speakerHref": "speakers/john-miller/",
+      "details": "Example speaker and talk"
+    },
+    {
+      "session": "Lunch break",
+      "duration": 60,
+      "details": "Time to relax and meet other attendees."
+    },
+    {
+      "session": "2 Designing simple interfaces",
+      "duration": 45,
+      "speakerName": "Alex Berger",
+      "speakerHref": "speakers/alex-berger/",
+      "details": "Example talk"
+    },
+    {
+      "session": "Group discussion",
+      "duration": 60,
+      "details": "Ideas for improving real-world digital experiences."
+    },
+    {
+      "session": "1 Accessibility in everyday design",
+      "duration": 45,
+      "speakerName": "Jane Smith",
+      "speakerHref": "speakers/jane-smith/",
+      "details": "Example speaker and talk"
+    },
+    {
+      "session": "Content and navigation",
+      "duration": 45,
+      "details": "How to organise information so people can find it."
+    },
+    {
+      "session": "Break",
+      "duration": 30,
+      "details": "Informal networking."
+    },
+    {
+      "session": "Questions and discussion",
+      "duration": 60,
+      "details": "Share experiences and lessons learned."
+    },
+    {
+      "session": "Closing",
+      "duration": 30,
+      "details": "Summary and next steps."
+    }
   ],
   "___mb_schema": "/.mattrbld/schemas/program.json"
 }
