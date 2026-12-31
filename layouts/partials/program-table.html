@@ -15,8 +15,8 @@
 
       <tr>
         <td>{{ $current.Format "15:04" }}–{{ $end.Format "15:04" }}</td>
-        <td>{{ .session }}</td>
-
+        <td>{{ .title }}</td>
+        
         <td>
           {{ if .speakerName }}
             <a href="{{ .speakerHref | relURL }}" class="speaker-link">

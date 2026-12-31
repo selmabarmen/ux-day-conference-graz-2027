@@ -3,78 +3,78 @@
   "startTime": "07:00",
   "schedule": [
     {
-      "session": "Arrival and check-in",
+      "title": "Arrival and check-in",
       "duration": 60,
       "details": "Meet other participants before the talks begin.",
       "speakerHref": "speakers/alex-berger/",
       "speakerName": "Alex Berger"
     },
     {
-      "session": "Welcome to UX Day Graz",
+      "title": "Welcome to UX Day Graz",
       "duration": 30,
       "details": "Introduction to the event and its theme.",
       "speakerName": "Alex Berger"
     },
     {
-      "session": "Understanding user needs",
+      "title": "Understanding user needs",
       "duration": 39,
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller/",
       "details": "Example speaker and talk"
     },
     {
-      "session": "Break",
+      "title": "Break",
       "duration": 29,
       "details": "Refreshments and networking."
     },
     {
-      "session": "Design with AI",
+      "title": "Design with AI",
       "duration": 43,
       "details": "Design talk on how AI can imporve design. ",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller"
     },
     {
-      "session": "Designing simple interfaces",
+      "title": "Designing simple interfaces",
       "duration": 30,
       "speakerName": "Alex Berger",
       "speakerHref": "speakers/alex-berger/",
       "details": "Example talk"
     },
     {
-      "session": "Lunch break",
+      "title": "Lunch break",
       "duration": 45,
       "details": "Time to relax and meet other attendees."
     },
     {
-      "session": "Group discussion",
+      "title": "Group discussion",
       "duration": 60,
       "details": "Ideas for improving real-world digital experiences."
     },
     {
-      "session": "Accessibility in everyday design",
+      "title": "Accessibility in everyday design",
       "duration": 45,
       "speakerName": "Jane Smith",
       "speakerHref": "speakers/jane-smith/",
       "details": "Example speaker and talk"
     },
     {
-      "session": "Break",
+      "title": "Break",
       "duration": 30,
       "details": "Informal networking."
     },
     {
-      "session": "Content and navigation",
+      "title": "Content and navigation",
       "duration": 38,
       "details": "How to organise information so people can find it."
     },
     {
-      "session": "Questions and discussion",
+      "title": "Questions and discussion",
       "duration": 60,
       "details": "Share experiences and lessons learned."
     },
     {
-      "session": "Closing",
+      "title": "Closing",
       "duration": 30,
       "details": "Summary and next steps."
     }
