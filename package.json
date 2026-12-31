@@ -2,7 +2,7 @@
   "name": "ux-day-graz-2027",
   "private": true,
   "scripts": {
-  "dev": "hugo server --bind 0.0.0.0 --port 3000 --baseURL http://localhost:3000/ --appendPort=false --disableFastRender"
+  "dev": "hugo server --bind 0.0.0.0 --port 1313 --baseURL http://localhost:1313/ --appendPort=false --disableFastRender"
 },
   "devDependencies": {
     "hugo-bin": "^0.171.2"
