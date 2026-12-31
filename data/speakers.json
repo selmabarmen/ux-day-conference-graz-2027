@@ -83,6 +83,19 @@
       "image": "images/daniel-smith.avif",
       "company": "Innovation Agency",
       "roles": "Speaker"
+    },
+    {
+      "additionalBio": "He likes hiking, cooking pasta, good typography, and keeping digital products simple.",
+      "bio": "Lukas Brenner is a UX designer from Vienna who works on banking and public transit apps. ",
+      "name": "Isaac Oberg",
+      "slug": "isaac-oberg",
+      "talk": "Generalists vs. specialists: What actually matters when hiring and mentoring product designers.",
+      "social": "@obergisaac",
+      "role": "Developer",
+      "website": "",
+      "image": "/images/Isaac Oberg.avif",
+      "company": "ViennaCode",
+      "roles": ""
     }
   ],
   "___mb_schema": "/.mattrbld/schemas/speakers.json"
