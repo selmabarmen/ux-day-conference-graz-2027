@@ -4,7 +4,7 @@
   "schedule": [
     {
       "title": "Arrival and check-in",
-      "duration (minutes)": 60,
+      "duration (minutes)": "60",
       "details": "Meet other participants before the talks begin.",
       "speakerHref": "speakers/alex-berger/",
       "speakerName": "Alex Berger"
