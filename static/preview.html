@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview Protocol Tester</title>
+</head>
+<body>
+  <h1>Mattrbld Preview Protocol Tester</h1>
+  <pre>Ready for output.</pre>
+  <script>
+    // replace this with the URL of your Mattrbld instance if you're using a custom one!
+    const MATTRBLD_INSTANCE = "https://app.mattrbld.com";
+    const output = document.body.querySelector('pre');
+
+    function handleMessage(e) {
+      // get the relevant details from the message
+      const { origin, data, source } = e;
+      console.log("Received origin:", origin);
+      console.log("Received data:", data);
+
+      if (origin !== MATTRBLD_INSTANCE) {
+        output.innerText = `The message came from an unallowed origin: ${origin}`;
+        return;
+      }
+
+      // handle the handshake
+      if (data && data.handshake) {
+        source.postMessage(
+          {
+            handshake: data.handshake,
+            supports: [],
+          },
+          MATTRBLD_INSTANCE
+        );
+      } else {
+        // Render the received data
+        output.innerText = JSON.stringify(data, null, 2);
+      }
+    }
+
+    // handle messages coming from Mattrbld
+    window.addEventListener('message', handleMessage);
+
+    // needed to signal Mattrbld that the page has   loaded if it was opened in a separate tab / window
+    if (window.opener) {
+      window.opener.postMessage(
+        { loaded: true }, MATTRBLD_INSTANCE
+      );
+    }
+  </script>
+</body>
