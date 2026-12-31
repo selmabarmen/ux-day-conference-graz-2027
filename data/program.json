@@ -4,78 +4,78 @@
   "schedule": [
     {
       "title": "Arrival and check-in",
-      "duration (minutes)": 60,
+      "duration (minutes)": "60",
       "details": "Meet other participants before the talks begin.",
       "speakerHref": "speakers/alex-berger/",
       "speakerName": "Alex Berger"
     },
     {
       "title": "Welcome to UX Day Graz",
-      "duration (minutes)": 30,
+      "duration (minutes)": "30",
       "details": "Introduction to the event and its theme.",
       "speakerName": "Alex Berger"
     },
     {
       "title": "Understanding user needs",
-      "duration (minutes)": 39,
+      "duration (minutes)": "60",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller/",
       "details": "Example speaker and talk"
     },
     {
       "title": "Break",
-      "duration (minutes)": 29,
+      "duration (minutes)": "30",
       "details": "Refreshments and networking."
     },
     {
       "title": "Design with AI",
-      "duration (minutes)": 43,
+      "duration (minutes)": "60",
       "details": "Design talk on how AI can imporve design. ",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller"
     },
     {
       "title": "Designing simple interfaces",
-      "duration (minutes)": 30,
+      "duration (minutes)": "60",
       "speakerName": "Alex Berger",
       "speakerHref": "speakers/alex-berger/",
       "details": "Example talk"
     },
     {
       "title": "Lunch break",
-      "duration (minutes)": 45,
+      "duration (minutes)": "45",
       "details": "Time to relax and meet other attendees."
     },
     {
       "title": "Group discussion",
-      "duration (minutes)": 60,
+      "duration (minutes)": "60",
       "details": "Ideas for improving real-world digital experiences."
     },
     {
       "title": "Accessibility in everyday design",
-      "duration (minutes)": 45,
+      "duration (minutes)": "60",
       "speakerName": "Jane Smith",
       "speakerHref": "speakers/jane-smith/",
       "details": "Example speaker and talk"
     },
     {
       "title": "Break",
-      "duration (minutes)": 30,
+      "duration (minutes)": "30",
       "details": "Informal networking."
     },
     {
       "title": "Content and navigation",
-      "duration (minutes)": 38,
+      "duration (minutes)": "60",
       "details": "How to organise information so people can find it."
     },
     {
       "title": "Questions and discussion",
-      "duration (minutes)": 60,
+      "duration (minutes)": "45",
       "details": "Share experiences and lessons learned."
     },
     {
       "title": "Closing",
-      "duration (minutes)": 30,
+      "duration (minutes)": "20",
       "details": "Summary and next steps."
     }
   ],
