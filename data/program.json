@@ -1,35 +1,35 @@
 {
   "heading": "Program",
-  "startTime": "07:00",
+  "startTime": "08:00",
   "schedule": [
     {
       "session": "Arrival and check-in",
       "duration": 60,
       "details": "Meet other participants before the talks begin.",
-      "speakerHref": "speakers/alex-berger/",
-      "speakerName": "Alex Berger"
+      "speakerHref": "",
+      "speakerName": ""
     },
     {
       "session": "Welcome to UX Day Graz",
       "duration": 30,
       "details": "Introduction to the event and its theme.",
-      "speakerName": "Alex Berger"
+      "speakerName": ""
     },
     {
       "session": "Understanding user needs",
-      "duration": 39,
+      "duration": 40,
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller/",
       "details": "Example speaker and talk"
     },
     {
       "session": "Break",
-      "duration": 29,
+      "duration": 30,
       "details": "Refreshments and networking."
     },
     {
       "session": "Design with AI",
-      "duration": 43,
+      "duration": 40,
       "details": "Design talk on how AI can imporve design. ",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller"
@@ -65,7 +65,7 @@
     },
     {
       "session": "Content and navigation",
-      "duration": 38,
+      "duration": 40,
       "details": "How to organise information so people can find it."
     },
     {
