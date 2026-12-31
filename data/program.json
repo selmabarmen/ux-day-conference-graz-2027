@@ -66,7 +66,9 @@
     {
       "title": "Content and navigation",
       "duration": "40",
-      "details": "How to organise information so people can find it."
+      "details": "How to organise information so people can find it.",
+      "speakerHref": "speakers/isaac-oberg",
+      "speakerName": "Isaac Oberg"
     },
     {
       "title": "Questions and discussion",
