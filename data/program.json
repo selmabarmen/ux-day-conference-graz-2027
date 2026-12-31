@@ -6,44 +6,44 @@
       "title": "Arrival and check-in",
       "duration": 60,
       "details": "Meet other participants before the talks begin.",
-      "speakerHref": "speakers/alex-berger/",
-      "speakerName": "Alex Berger"
+      "speakerHref": "",
+      "speakerName": ""
     },
     {
       "title": "Welcome to UX Day Graz",
       "duration": 30,
       "details": "Introduction to the event and its theme.",
-      "speakerName": "Alex Berger"
+      "speakerName": ""
     },
     {
       "title": "Understanding user needs",
-      "duration": 39,
+      "duration": "30",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller/",
       "details": "Example speaker and talk"
     },
     {
       "title": "Break",
-      "duration": 29,
+      "duration": "45",
       "details": "Refreshments and networking."
     },
     {
       "title": "Design with AI",
-      "duration": 43,
+      "duration": "60",
       "details": "Design talk on how AI can imporve design. ",
       "speakerName": "John Miller",
       "speakerHref": "speakers/john-miller"
     },
     {
       "title": "Designing simple interfaces",
-      "duration": 30,
+      "duration": "70",
       "speakerName": "Alex Berger",
       "speakerHref": "speakers/alex-berger/",
       "details": "Example talk"
     },
     {
       "title": "Lunch break",
-      "duration": 45,
+      "duration": "60",
       "details": "Time to relax and meet other attendees."
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "title": "Content and navigation",
-      "duration": 38,
+      "duration": "40",
       "details": "How to organise information so people can find it."
     },
     {
